@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+.npmrc
+.omp/mcp.json
+.codex/config.toml
+/data/*.tmp
